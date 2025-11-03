@@ -1,0 +1,13 @@
+key_name = "mykey-staging"
+security_group = "allow-ssh-staging"
+ingress_from_port = 22
+ingress_to_port = 22
+ingress_protocol = "tcp"
+ingress_cidr_blocks = ["0.0.0.0/0"]
+egress_from_port = 0
+egress_to_port = 0
+egress_protocol = "-1"
+egress_cidr_blocks = ["0.0.0.0/0"]
+server_name = "ayush-2-staging"
+instance_type = "t2.micro"
+instance_ami_id = "ami-0ecb62995f68bb549"
