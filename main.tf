@@ -1,5 +1,4 @@
-// this is root module for terraform cicd project where we call child modules for ec2, keypair and security group
-
+// this is child module for terraform cicd project where we call root modules
 module "keypair"{
     source = "./modules/key_pair"
     key_name = var.key_name
